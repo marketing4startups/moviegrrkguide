@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>100 Greatest Movies — The Movie 100</title>
+  <meta name="description" content="Explore the 100 greatest movies, with an editorial countdown, original reviews, decade and director stats, watchlist, TV ranking and games canon.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="100 Greatest Movies — The Movie 100">
+  <meta property="og:description" content="A definitive countdown of 100 essential films, with reviews, stats and a personal watchlist.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Movie 100","description":"A curated countdown of 100 essential movies.","potentialAction":{"@type":"SearchAction","target":"./?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
+  <script src="plausible-config.js"></script>
+  <script src="plausible.js" defer></script>
+  <script src="privacy-consent.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="The Movie 100 home"><span>THE</span><strong>MOVIE 100</strong></a>
+    <button class="menu-button" aria-label="Open menu">Menu</button>
+    <nav>
+      <a href="#countdown">Countdown</a>
+      <a href="reviews/index.html">Reviews</a>
+      <a href="tv/index.html">TV 50</a>
+      <a href="games/index.html">Games 25</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A definitive film countdown · Updated November 2026</p>
+      <h1>The 100 Greatest<br><em>Movies Ever Made</em></h1>
+      <p class="hero-dek">One hundred films chosen by readers, ranked in full with original reviews.</p>
+      <a class="hero-link" href="#countdown">Enter the countdown <span>↓</span></a>
+    </section>
+
+    <section id="top-ten" class="top-ten">
+      <div class="section-heading"><p>The first cut</p><h2>Top ten</h2></div>
+      <div id="top-ten-grid" class="top-ten-grid"></div>
+    </section>
+
+    <section id="countdown" class="countdown-section">
+      <div class="section-heading"><p>The full canon</p><h2>1—100</h2></div>
+      <div class="archive-controls">
+        <label>Search <input id="film-search" type="search" placeholder="Title or director"></label>
+        <label>Decade <select id="film-decade"><option value="">All decades</option></select></label>
+        <label>Genre <select id="film-genre"><option value="">All genres</option></select></label>
+        <button id="film-reset">Reset</button>
+        <button id="watchlist-toggle" aria-pressed="false">Watchlist <span id="watchlist-count">0</span></button>
+      </div>
+      <div id="film-grid" class="film-grid"></div>
+      <p id="film-empty" hidden>No films match those filters.</p>
+    </section>
+
+    <section class="stats-section">
+      <div class="section-heading"><p>Reading the canon</p><h2>By the numbers</h2></div>
+      <div class="stats-grid">
+        <article><h3>Decades</h3><div id="decade-chart" class="bar-chart"></div></article>
+        <article><h3>Directors</h3><ol id="director-list"></ol></article>
+        <article><h3>Genres</h3><div id="genre-chart" class="genre-tags"></div></article>
+      </div>
+    </section>
+
+    <section id="cinema" class="cinema-section">
+      <div class="cinema-header"><p>New in cinemas this week</p><h2>November 27—December 3, 2026</h2><span class="cinema-marquee">WEEK 48</span></div>
+      <p class="cinema-intro">Five verified theatrical releases arrive in US cinemas for the weekend of Friday, November 27.</p>
+      <div class="cinema-grid">
+        <article class="cinema-lead">
+          <p class="ticket-label">The lead release</p><time datetime="2026-11-27">November 27, 2026</time>
+          <h3>Zootopia 2</h3><p class="cinema-credit">Director: Jared Bush &amp; Byron Howard · Walt Disney Studios · 108 min</p>
+          <p class="cinema-note">Judy and Nick return with a brighter case and the same sharply observed animal metropolis.</p>
+          <p class="cinema-cast"><b>With</b> Ginnifer Goodwin, Jason Bateman, Ke Huy Quan</p>
+        </article>
+        <article class="cinema-card"><time datetime="2026-11-27">November 27, 2026</time><h3>Hamnet</h3><p>Chloé Zhao · Focus Features · 125 min</p><p>Jessie Buckley, Paul Mescal · Drama</p></article>
+        <article class="cinema-card"><time datetime="2026-11-27">November 27, 2026</time><h3>Eternity</h3><p>David Freyne · A24 · 114 min</p><p>Elizabeth Olsen, Miles Teller · Romance</p></article>
+        <article class="cinema-card"><time datetime="2026-11-27">November 27, 2026</time><h3>Nuremberg</h3><p>James Vanderbilt · Sony Pictures Classics · 148 min</p><p>Russell Crowe, Rami Malek · Historical drama</p></article>
+        <article class="cinema-card"><time datetime="2026-11-27">November 27, 2026</time><h3>The Running Man</h3><p>Edgar Wright · Paramount · 133 min</p><p>Glen Powell, Emilia Jones · Thriller</p></article>
+      </div>
+      <footer class="cinema-footer"><span>Updated November 27, 2026</span><a href="https://www.boxofficemojo.com/calendar/2026-11-27/">Release calendar ↗</a></footer>
+    </section>
+
+    <section class="companion-callouts">
+      <a href="tv/index.html"><span>TV / 50</span><h2>Television's greatest</h2><p>#01 The Sopranos · #02 The Wire · #03 Breaking Bad</p></a>
+      <a href="games/index.html"><span>Games / 25</span><h2>From the arcade</h2><p>#01 Ocarina of Time · #02 Super Mario Bros. · #03 Tetris</p></a>
+    </section>
+  </main>
+
+  <dialog id="film-dialog"><button id="dialog-close" aria-label="Close">×</button><div id="dialog-body"></div></dialog>
+  <footer class="site-footer"><p>The Movie 100</p><p>Independent film discovery and criticism.</p><div class="footer-privacy"><a href="privacy.html">Privacy notice</a><button class="privacy-settings" type="button">Privacy settings</button></div></footer>
+  <script src="data/films.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

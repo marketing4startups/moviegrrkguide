@@ -1,0 +1,23 @@
+{
+  "name": "empire-100",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "npm run build:films && npm run build:reviews && npm run build:tv && npm run build:games",
+    "build:films": "node scripts/build-films.mjs",
+    "build:reviews": "node scripts/build-reviews.mjs",
+    "build:tv": "node scripts/build-tv.mjs",
+    "build:games": "node scripts/build-games.mjs",
+    "check": "npm run check:reviews && npm run check:tv && npm run check:games && npm run check:cinema && npm run check:plausible && npm run check:homepage",
+    "check:reviews": "node scripts/check-reviews.mjs",
+    "check:tv": "node scripts/check-tv.mjs",
+    "check:games": "node scripts/check-games.mjs",
+    "check:cinema": "node scripts/check-cinema.mjs",
+    "check:plausible": "node scripts/check-plausible.mjs",
+    "check:homepage": "node scripts/check-homepage.mjs",
+    "start": "node server.mjs"
+  }
+}
